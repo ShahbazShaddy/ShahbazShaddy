@@ -48,7 +48,7 @@ I build AI systems that have to be right. Most of my work sits where LLMs, retri
 
 **AI Lab, UET Lahore.** Proposed a two-layer ensemble learning framework for early sepsis detection in ICU patients and wrote the manuscript.
 
-**Xavor Corporation.** With my team, built Automated FRT, which automates the Functional Reach Test for balance and fall risk. It won 1st place among 40+ teams at the Xavor and UET AI Bootcamp. I built the Llama 3 screening chatbot and the MediaPipe and OpenCV pipeline that measures reach in centimetres from a live camera.
+**Xavor Corporation.** With my team, built [Automated FRT](https://github.com/ShahbazShaddy/Automated-FRT), which automates the Functional Reach Test for balance and fall risk. It won 1st place among 40+ teams at the Xavor and UET AI Bootcamp. I built the Llama 3 screening chatbot and the MediaPipe and OpenCV pipeline that measures reach in centimetres from a live camera.
 
 **Community.** Microsoft Learn Student Ambassador, Devsinc Campus Ambassador, Defang Campus Advocate and Notion Campus Leader. Co-founded [Cipher Craft](https://www.ciphercraft.club/), a free hackathon for 300+ students.
 
@@ -116,8 +116,8 @@ More on my [portfolio](https://shahbaztech.vercel.app/work).
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ShahbazShaddy&show_icons=true&hide_border=true&count_private=true&theme=default" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShahbazShaddy&layout=compact&hide_border=true&theme=default" alt="Top languages" />
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ShahbazShaddy&theme=default" alt="GitHub stats" />
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ShahbazShaddy&theme=default" alt="Top languages by commit" />
 
 <img src="https://streak-stats.demolab.com/?user=ShahbazShaddy&hide_border=true" alt="GitHub streak" />
 
